@@ -167,8 +167,9 @@ date,value,series,series_id,category,unit,frequency
 2025-06-01,209.84107579462105,Dwelling Price Index ;  Australia ;,A83728647F,House Prices,Index,Quarter
 2025-09-01,214.119804400978,Dwelling Price Index ;  Australia ;,A83728647F,House Prices,Index,Quarter
 2025-12-01,222.73838630806847,Dwelling Price Index ;  Australia ;,A83728647F,House Prices,Index,Quarter
-2026-03-01,225.8761206193969,Dwelling Price Index ;  Australia ;,A83728647F,House Prices,Index,Quarter
-2026-06-01,224.20537897310516,Dwelling Price Index ;  Australia ;,A83728647F,House Prices,Index,Quarter
+2026-03-01,227.07823960880194,Dwelling Price Index ;  Australia ;,A83728647F,House Prices,Index,Quarter
+2026-06-01,222.0048899755501,Dwelling Price Index ;  Australia ;,A83728647F,House Prices,Index,Quarter
+2026-09-01,213.97718011409944,Dwelling Price Index ;  Australia ;,A83728647F,House Prices,Index,Quarter
 2011-09-01,100,Dwelling Price Index ;  Australian Capital Territory ;,A83728642V,House Prices,Index,Quarter
 2011-12-01,102.55707762557078,Dwelling Price Index ;  Australian Capital Territory ;,A83728642V,House Prices,Index,Quarter
 2012-03-01,101.00456621004565,Dwelling Price Index ;  Australian Capital Territory ;,A83728642V,House Prices,Index,Quarter
@@ -227,8 +228,9 @@ date,value,series,series_id,category,unit,frequency
 2025-06-01,174.11872146118722,Dwelling Price Index ;  Australian Capital Territory ;,A83728642V,House Prices,Index,Quarter
 2025-09-01,173.31506849315068,Dwelling Price Index ;  Australian Capital Territory ;,A83728642V,House Prices,Index,Quarter
 2025-12-01,184.16438356164383,Dwelling Price Index ;  Australian Capital Territory ;,A83728642V,House Prices,Index,Quarter
-2026-03-01,181.7351598173516,Dwelling Price Index ;  Australian Capital Territory ;,A83728642V,House Prices,Index,Quarter
-2026-06-01,179.30593607305937,Dwelling Price Index ;  Australian Capital Territory ;,A83728642V,House Prices,Index,Quarter
+2026-03-01,181.91780821917808,Dwelling Price Index ;  Australian Capital Territory ;,A83728642V,House Prices,Index,Quarter
+2026-06-01,178.70319634703196,Dwelling Price Index ;  Australian Capital Territory ;,A83728642V,House Prices,Index,Quarter
+2026-09-01,172.93150684931507,Dwelling Price Index ;  Australian Capital Territory ;,A83728642V,House Prices,Index,Quarter
 2011-09-01,100,Dwelling Price Index ;  New South Wales ;,A83728607L,House Prices,Index,Quarter
 2011-12-01,98.98298816568047,Dwelling Price Index ;  New South Wales ;,A83728607L,House Prices,Index,Quarter
 2012-03-01,101.16494082840237,Dwelling Price Index ;  New South Wales ;,A83728607L,House Prices,Index,Quarter
@@ -287,8 +289,9 @@ date,value,series,series_id,category,unit,frequency
 2025-06-01,236.7233727810651,Dwelling Price Index ;  New South Wales ;,A83728607L,House Prices,Index,Quarter
 2025-09-01,239.55251479289942,Dwelling Price Index ;  New South Wales ;,A83728607L,House Prices,Index,Quarter
 2025-12-01,245.6730769230769,Dwelling Price Index ;  New South Wales ;,A83728607L,House Prices,Index,Quarter
-2026-03-01,247.3372781065089,Dwelling Price Index ;  New South Wales ;,A83728607L,House Prices,Index,Quarter
-2026-06-01,241.29068047337282,Dwelling Price Index ;  New South Wales ;,A83728607L,House Prices,Index,Quarter
+2026-03-01,249.3897928994083,Dwelling Price Index ;  New South Wales ;,A83728607L,House Prices,Index,Quarter
+2026-06-01,238.83136094674558,Dwelling Price Index ;  New South Wales ;,A83728607L,House Prices,Index,Quarter
+2026-09-01,228.75369822485206,Dwelling Price Index ;  New South Wales ;,A83728607L,House Prices,Index,Quarter
 2011-09-01,100,Dwelling Price Index ;  Northern Territory ;,A83728637A,House Prices,Index,Quarter
 2011-12-01,90.39602066194757,Dwelling Price Index ;  Northern Territory ;,A83728637A,House Prices,Index,Quarter
 2012-03-01,88.88463745934571,Dwelling Price Index ;  Northern Territory ;,A83728637A,House Prices,Index,Quarter
@@ -347,8 +350,9 @@ date,value,series,series_id,category,unit,frequency
 2025-06-01,102.48708628276258,Dwelling Price Index ;  Northern Territory ;,A83728637A,House Prices,Index,Quarter
 2025-09-01,106.27511000573942,Dwelling Price Index ;  Northern Territory ;,A83728637A,House Prices,Index,Quarter
 2025-12-01,110.73273388176771,Dwelling Price Index ;  Northern Territory ;,A83728637A,House Prices,Index,Quarter
-2026-03-01,112.55022001147886,Dwelling Price Index ;  Northern Territory ;,A83728637A,House Prices,Index,Quarter
-2026-06-01,117.54352400994834,Dwelling Price Index ;  Northern Territory ;,A83728637A,House Prices,Index,Quarter
+2026-03-01,112.53108857853454,Dwelling Price Index ;  Northern Territory ;,A83728637A,House Prices,Index,Quarter
+2026-06-01,115.85995791084751,Dwelling Price Index ;  Northern Territory ;,A83728637A,House Prices,Index,Quarter
+2026-09-01,116.7400038262866,Dwelling Price Index ;  Northern Territory ;,A83728637A,House Prices,Index,Quarter
 2011-09-01,100,Dwelling Price Index ;  Queensland ;,A83728617T,House Prices,Index,Quarter
 2011-12-01,99.27705223880596,Dwelling Price Index ;  Queensland ;,A83728617T,House Prices,Index,Quarter
 2012-03-01,98.50746268656717,Dwelling Price Index ;  Queensland ;,A83728617T,House Prices,Index,Quarter
@@ -407,8 +411,9 @@ date,value,series,series_id,category,unit,frequency
 2025-06-01,228.49813432835816,Dwelling Price Index ;  Queensland ;,A83728617T,House Prices,Index,Quarter
 2025-09-01,238.03638059701493,Dwelling Price Index ;  Queensland ;,A83728617T,House Prices,Index,Quarter
 2025-12-01,250.86287313432837,Dwelling Price Index ;  Queensland ;,A83728617T,House Prices,Index,Quarter
-2026-03-01,259.9813432835821,Dwelling Price Index ;  Queensland ;,A83728617T,House Prices,Index,Quarter
-2026-06-01,263.6660447761194,Dwelling Price Index ;  Queensland ;,A83728617T,House Prices,Index,Quarter
+2026-03-01,260.70429104477614,Dwelling Price Index ;  Queensland ;,A83728617T,House Prices,Index,Quarter
+2026-06-01,260.14458955223876,Dwelling Price Index ;  Queensland ;,A83728617T,House Prices,Index,Quarter
+2026-09-01,250.39645522388062,Dwelling Price Index ;  Queensland ;,A83728617T,House Prices,Index,Quarter
 2011-09-01,100,Dwelling Price Index ;  South Australia ;,A83728622K,House Prices,Index,Quarter
 2011-12-01,101.15819952619111,Dwelling Price Index ;  South Australia ;,A83728622K,House Prices,Index,Quarter
 2012-03-01,99.34193208739141,Dwelling Price Index ;  South Australia ;,A83728622K,House Prices,Index,Quarter
@@ -467,8 +472,9 @@ date,value,series,series_id,category,unit,frequency
 2025-06-01,228.32324295867332,Dwelling Price Index ;  South Australia ;,A83728622K,House Prices,Index,Quarter
 2025-09-01,236.1410897604633,Dwelling Price Index ;  South Australia ;,A83728622K,House Prices,Index,Quarter
 2025-12-01,247.03869439326138,Dwelling Price Index ;  South Australia ;,A83728622K,House Prices,Index,Quarter
-2026-03-01,254.35640958146882,Dwelling Price Index ;  South Australia ;,A83728622K,House Prices,Index,Quarter
-2026-06-01,257.8573308765465,Dwelling Price Index ;  South Australia ;,A83728622K,House Prices,Index,Quarter
+2026-03-01,254.3300868649645,Dwelling Price Index ;  South Australia ;,A83728622K,House Prices,Index,Quarter
+2026-06-01,257.88365359305084,Dwelling Price Index ;  South Australia ;,A83728622K,House Prices,Index,Quarter
+2026-09-01,252.5138194261648,Dwelling Price Index ;  South Australia ;,A83728622K,House Prices,Index,Quarter
 2011-09-01,100,Dwelling Price Index ;  Tasmania ;,A83728632R,House Prices,Index,Quarter
 2011-12-01,101.60603080957063,Dwelling Price Index ;  Tasmania ;,A83728632R,House Prices,Index,Quarter
 2012-03-01,99.86889544411667,Dwelling Price Index ;  Tasmania ;,A83728632R,House Prices,Index,Quarter
@@ -527,8 +533,9 @@ date,value,series,series_id,category,unit,frequency
 2025-06-01,220.78007210750573,Dwelling Price Index ;  Tasmania ;,A83728632R,House Prices,Index,Quarter
 2025-09-01,226.05703048180925,Dwelling Price Index ;  Tasmania ;,A83728632R,House Prices,Index,Quarter
 2025-12-01,239.5935758767617,Dwelling Price Index ;  Tasmania ;,A83728632R,House Prices,Index,Quarter
-2026-03-01,235.23434939364142,Dwelling Price Index ;  Tasmania ;,A83728632R,House Prices,Index,Quarter
-2026-06-01,240.31465093411995,Dwelling Price Index ;  Tasmania ;,A83728632R,House Prices,Index,Quarter
+2026-03-01,238.97082923631595,Dwelling Price Index ;  Tasmania ;,A83728632R,House Prices,Index,Quarter
+2026-06-01,237.49590298262865,Dwelling Price Index ;  Tasmania ;,A83728632R,House Prices,Index,Quarter
+2026-09-01,236.21763356276628,Dwelling Price Index ;  Tasmania ;,A83728632R,House Prices,Index,Quarter
 2011-09-01,100,Dwelling Price Index ;  Victoria ;,A83728612F,House Prices,Index,Quarter
 2011-12-01,98.82949668357394,Dwelling Price Index ;  Victoria ;,A83728612F,House Prices,Index,Quarter
 2012-03-01,97.54194303550527,Dwelling Price Index ;  Victoria ;,A83728612F,House Prices,Index,Quarter
@@ -587,8 +594,9 @@ date,value,series,series_id,category,unit,frequency
 2025-06-01,179.12602419040186,Dwelling Price Index ;  Victoria ;,A83728612F,House Prices,Index,Quarter
 2025-09-01,180.82325399921965,Dwelling Price Index ;  Victoria ;,A83728612F,House Prices,Index,Quarter
 2025-12-01,185.87592664845883,Dwelling Price Index ;  Victoria ;,A83728612F,House Prices,Index,Quarter
-2026-03-01,182.98868513460786,Dwelling Price Index ;  Victoria ;,A83728612F,House Prices,Index,Quarter
-2026-06-01,179.16504096761605,Dwelling Price Index ;  Victoria ;,A83728612F,House Prices,Index,Quarter
+2026-03-01,184.15918845103394,Dwelling Price Index ;  Victoria ;,A83728612F,House Prices,Index,Quarter
+2026-06-01,179.4186500195084,Dwelling Price Index ;  Victoria ;,A83728612F,House Prices,Index,Quarter
+2026-09-01,173.97580959812717,Dwelling Price Index ;  Victoria ;,A83728612F,House Prices,Index,Quarter
 2011-09-01,100,Dwelling Price Index ;  Western Australia ;,A83728627W,House Prices,Index,Quarter
 2011-12-01,99.35213414634147,Dwelling Price Index ;  Western Australia ;,A83728627W,House Prices,Index,Quarter
 2012-03-01,101.44817073170734,Dwelling Price Index ;  Western Australia ;,A83728627W,House Prices,Index,Quarter
@@ -648,7 +656,8 @@ date,value,series,series_id,category,unit,frequency
 2025-09-01,179.9733231707317,Dwelling Price Index ;  Western Australia ;,A83728627W,House Prices,Index,Quarter
 2025-12-01,196.4748475609756,Dwelling Price Index ;  Western Australia ;,A83728627W,House Prices,Index,Quarter
 2026-03-01,209.45121951219514,Dwelling Price Index ;  Western Australia ;,A83728627W,House Prices,Index,Quarter
-2026-06-01,214.11966463414637,Dwelling Price Index ;  Western Australia ;,A83728627W,House Prices,Index,Quarter
+2026-06-01,207.50762195121953,Dwelling Price Index ;  Western Australia ;,A83728627W,House Prices,Index,Quarter
+2026-09-01,198.79954268292684,Dwelling Price Index ;  Western Australia ;,A83728627W,House Prices,Index,Quarter
 2011-09-01,490.8,Mean Dwelling Price ; Australia ;,A83728647F,House Prices,$'000,Quarter
 2011-12-01,486.9,Mean Dwelling Price ; Australia ;,A83728647F,House Prices,$'000,Quarter
 2012-03-01,488.6,Mean Dwelling Price ; Australia ;,A83728647F,House Prices,$'000,Quarter
@@ -707,8 +716,9 @@ date,value,series,series_id,category,unit,frequency
 2025-06-01,1029.9,Mean Dwelling Price ; Australia ;,A83728647F,House Prices,$'000,Quarter
 2025-09-01,1050.9,Mean Dwelling Price ; Australia ;,A83728647F,House Prices,$'000,Quarter
 2025-12-01,1093.2,Mean Dwelling Price ; Australia ;,A83728647F,House Prices,$'000,Quarter
-2026-03-01,1108.6,Mean Dwelling Price ; Australia ;,A83728647F,House Prices,$'000,Quarter
-2026-06-01,1100.4,Mean Dwelling Price ; Australia ;,A83728647F,House Prices,$'000,Quarter
+2026-03-01,1114.5,Mean Dwelling Price ; Australia ;,A83728647F,House Prices,$'000,Quarter
+2026-06-01,1089.6,Mean Dwelling Price ; Australia ;,A83728647F,House Prices,$'000,Quarter
+2026-09-01,1050.2,Mean Dwelling Price ; Australia ;,A83728647F,House Prices,$'000,Quarter
 2003-09-01,182.5,Median Price Attached Dwellings ;  Adelaide ;,A83728558C,House Prices,$'000,Quarter
 2003-12-01,191,Median Price Attached Dwellings ;  Adelaide ;,A83728558C,House Prices,$'000,Quarter
 2004-03-01,193.5,Median Price Attached Dwellings ;  Adelaide ;,A83728558C,House Prices,$'000,Quarter
@@ -797,10 +807,11 @@ date,value,series,series_id,category,unit,frequency
 2024-12-01,640,Median Price Attached Dwellings ;  Adelaide ;,A83728558C,House Prices,$'000,Quarter
 2025-03-01,640,Median Price Attached Dwellings ;  Adelaide ;,A83728558C,House Prices,$'000,Quarter
 2025-06-01,660,Median Price Attached Dwellings ;  Adelaide ;,A83728558C,House Prices,$'000,Quarter
-2025-09-01,685.3,Median Price Attached Dwellings ;  Adelaide ;,A83728558C,House Prices,$'000,Quarter
+2025-09-01,685,Median Price Attached Dwellings ;  Adelaide ;,A83728558C,House Prices,$'000,Quarter
 2025-12-01,735,Median Price Attached Dwellings ;  Adelaide ;,A83728558C,House Prices,$'000,Quarter
 2026-03-01,742,Median Price Attached Dwellings ;  Adelaide ;,A83728558C,House Prices,$'000,Quarter
-2026-06-01,725,Median Price Attached Dwellings ;  Adelaide ;,A83728558C,House Prices,$'000,Quarter
+2026-06-01,723.5,Median Price Attached Dwellings ;  Adelaide ;,A83728558C,House Prices,$'000,Quarter
+2026-09-01,725,Median Price Attached Dwellings ;  Adelaide ;,A83728558C,House Prices,$'000,Quarter
 2003-09-01,221,Median Price Attached Dwellings ;  Brisbane ;,A83728554V,House Prices,$'000,Quarter
 2003-12-01,241.6,Median Price Attached Dwellings ;  Brisbane ;,A83728554V,House Prices,$'000,Quarter
 2004-03-01,249,Median Price Attached Dwellings ;  Brisbane ;,A83728554V,House Prices,$'000,Quarter
@@ -889,10 +900,11 @@ date,value,series,series_id,category,unit,frequency
 2024-12-01,655,Median Price Attached Dwellings ;  Brisbane ;,A83728554V,House Prices,$'000,Quarter
 2025-03-01,685,Median Price Attached Dwellings ;  Brisbane ;,A83728554V,House Prices,$'000,Quarter
 2025-06-01,708,Median Price Attached Dwellings ;  Brisbane ;,A83728554V,House Prices,$'000,Quarter
-2025-09-01,745,Median Price Attached Dwellings ;  Brisbane ;,A83728554V,House Prices,$'000,Quarter
+2025-09-01,740,Median Price Attached Dwellings ;  Brisbane ;,A83728554V,House Prices,$'000,Quarter
 2025-12-01,795,Median Price Attached Dwellings ;  Brisbane ;,A83728554V,House Prices,$'000,Quarter
 2026-03-01,840,Median Price Attached Dwellings ;  Brisbane ;,A83728554V,House Prices,$'000,Quarter
-2026-06-01,830.1,Median Price Attached Dwellings ;  Brisbane ;,A83728554V,House Prices,$'000,Quarter
+2026-06-01,837.5,Median Price Attached Dwellings ;  Brisbane ;,A83728554V,House Prices,$'000,Quarter
+2026-09-01,805.9,Median Price Attached Dwellings ;  Brisbane ;,A83728554V,House Prices,$'000,Quarter
 2003-09-01,290,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
 2003-12-01,300,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
 2004-03-01,295,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
@@ -977,14 +989,15 @@ date,value,series,series_id,category,unit,frequency
 2023-12-01,626,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
 2024-03-01,605,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
 2024-06-01,630,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
-2024-09-01,600,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
+2024-09-01,597.5,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
 2024-12-01,610,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
 2025-03-01,600,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
-2025-06-01,605,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
-2025-09-01,618,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
-2025-12-01,630,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
-2026-03-01,629.9,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
-2026-06-01,615,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
+2025-06-01,600,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
+2025-09-01,615.3,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
+2025-12-01,624,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
+2026-03-01,627.7,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
+2026-06-01,610,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
+2026-09-01,600,Median Price Attached Dwellings ;  Canberra ;,A83728574C,House Prices,$'000,Quarter
 2003-09-01,130,Median Price Attached Dwellings ;  Darwin ;,A83728570V,House Prices,$'000,Quarter
 2003-12-01,135.5,Median Price Attached Dwellings ;  Darwin ;,A83728570V,House Prices,$'000,Quarter
 2004-03-01,147.1,Median Price Attached Dwellings ;  Darwin ;,A83728570V,House Prices,$'000,Quarter
@@ -1070,13 +1083,14 @@ date,value,series,series_id,category,unit,frequency
 2024-03-01,390,Median Price Attached Dwellings ;  Darwin ;,A83728570V,House Prices,$'000,Quarter
 2024-06-01,356,Median Price Attached Dwellings ;  Darwin ;,A83728570V,House Prices,$'000,Quarter
 2024-09-01,350,Median Price Attached Dwellings ;  Darwin ;,A83728570V,House Prices,$'000,Quarter
-2024-12-01,341,Median Price Attached Dwellings ;  Darwin ;,A83728570V,House Prices,$'000,Quarter
+2024-12-01,342,Median Price Attached Dwellings ;  Darwin ;,A83728570V,House Prices,$'000,Quarter
 2025-03-01,360,Median Price Attached Dwellings ;  Darwin ;,A83728570V,House Prices,$'000,Quarter
 2025-06-01,380.6,Median Price Attached Dwellings ;  Darwin ;,A83728570V,House Prices,$'000,Quarter
-2025-09-01,405,Median Price Attached Dwellings ;  Darwin ;,A83728570V,House Prices,$'000,Quarter
-2025-12-01,432.3,Median Price Attached Dwellings ;  Darwin ;,A83728570V,House Prices,$'000,Quarter
+2025-09-01,400,Median Price Attached Dwellings ;  Darwin ;,A83728570V,House Prices,$'000,Quarter
+2025-12-01,430,Median Price Attached Dwellings ;  Darwin ;,A83728570V,House Prices,$'000,Quarter
 2026-03-01,430,Median Price Attached Dwellings ;  Darwin ;,A83728570V,House Prices,$'000,Quarter
-2026-06-01,445.5,Median Price Attached Dwellings ;  Darwin ;,A83728570V,House Prices,$'000,Quarter
+2026-06-01,450,Median Price Attached Dwellings ;  Darwin ;,A83728570V,House Prices,$'000,Quarter
+2026-09-01,475,Median Price Attached Dwellings ;  Darwin ;,A83728570V,House Prices,$'000,Quarter
 2003-09-01,165,Median Price Attached Dwellings ;  Hobart ;,A83728566C,House Prices,$'000,Quarter
 2003-12-01,175,Median Price Attached Dwellings ;  Hobart ;,A83728566C,House Prices,$'000,Quarter
 2004-03-01,192,Median Price Attached Dwellings ;  Hobart ;,A83728566C,House Prices,$'000,Quarter
@@ -1164,11 +1178,12 @@ date,value,series,series_id,category,unit,frequency
 2024-09-01,525,Median Price Attached Dwellings ;  Hobart ;,A83728566C,House Prices,$'000,Quarter
 2024-12-01,537.5,Median Price Attached Dwellings ;  Hobart ;,A83728566C,House Prices,$'000,Quarter
 2025-03-01,550,Median Price Attached Dwellings ;  Hobart ;,A83728566C,House Prices,$'000,Quarter
-2025-06-01,556.3,Median Price Attached Dwellings ;  Hobart ;,A83728566C,House Prices,$'000,Quarter
-2025-09-01,580,Median Price Attached Dwellings ;  Hobart ;,A83728566C,House Prices,$'000,Quarter
+2025-06-01,555.5,Median Price Attached Dwellings ;  Hobart ;,A83728566C,House Prices,$'000,Quarter
+2025-09-01,572.5,Median Price Attached Dwellings ;  Hobart ;,A83728566C,House Prices,$'000,Quarter
 2025-12-01,605,Median Price Attached Dwellings ;  Hobart ;,A83728566C,House Prices,$'000,Quarter
-2026-03-01,610,Median Price Attached Dwellings ;  Hobart ;,A83728566C,House Prices,$'000,Quarter
-2026-06-01,600,Median Price Attached Dwellings ;  Hobart ;,A83728566C,House Prices,$'000,Quarter
+2026-03-01,605,Median Price Attached Dwellings ;  Hobart ;,A83728566C,House Prices,$'000,Quarter
+2026-06-01,608,Median Price Attached Dwellings ;  Hobart ;,A83728566C,House Prices,$'000,Quarter
+2026-09-01,573.5,Median Price Attached Dwellings ;  Hobart ;,A83728566C,House Prices,$'000,Quarter
 2003-09-01,276,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
 2003-12-01,285,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
 2004-03-01,272.5,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
@@ -1252,15 +1267,16 @@ date,value,series,series_id,category,unit,frequency
 2023-09-01,625,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
 2023-12-01,635,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
 2024-03-01,630,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
-2024-06-01,630,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
-2024-09-01,620,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
-2024-12-01,627.5,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
-2025-03-01,630,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
-2025-06-01,603,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
-2025-09-01,590,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
-2025-12-01,650,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
+2024-06-01,635,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
+2024-09-01,633.2,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
+2024-12-01,630,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
+2025-03-01,640,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
+2025-06-01,605,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
+2025-09-01,600,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
+2025-12-01,655.1,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
 2026-03-01,590.8,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
-2026-06-01,590,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
+2026-06-01,600,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
+2026-09-01,600,Median Price Attached Dwellings ;  Melbourne ;,A83728550K,House Prices,$'000,Quarter
 2003-09-01,195,Median Price Attached Dwellings ;  Perth ;,A83728562V,House Prices,$'000,Quarter
 2003-12-01,198,Median Price Attached Dwellings ;  Perth ;,A83728562V,House Prices,$'000,Quarter
 2004-03-01,208,Median Price Attached Dwellings ;  Perth ;,A83728562V,House Prices,$'000,Quarter
@@ -1349,10 +1365,11 @@ date,value,series,series_id,category,unit,frequency
 2024-12-01,559,Median Price Attached Dwellings ;  Perth ;,A83728562V,House Prices,$'000,Quarter
 2025-03-01,575,Median Price Attached Dwellings ;  Perth ;,A83728562V,House Prices,$'000,Quarter
 2025-06-01,600,Median Price Attached Dwellings ;  Perth ;,A83728562V,House Prices,$'000,Quarter
-2025-09-01,630,Median Price Attached Dwellings ;  Perth ;,A83728562V,House Prices,$'000,Quarter
+2025-09-01,627.5,Median Price Attached Dwellings ;  Perth ;,A83728562V,House Prices,$'000,Quarter
 2025-12-01,700,Median Price Attached Dwellings ;  Perth ;,A83728562V,House Prices,$'000,Quarter
 2026-03-01,740,Median Price Attached Dwellings ;  Perth ;,A83728562V,House Prices,$'000,Quarter
 2026-06-01,730,Median Price Attached Dwellings ;  Perth ;,A83728562V,House Prices,$'000,Quarter
+2026-09-01,690,Median Price Attached Dwellings ;  Perth ;,A83728562V,House Prices,$'000,Quarter
 2003-09-01,240,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
 2003-12-01,250,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
 2004-03-01,269,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
@@ -1436,15 +1453,16 @@ date,value,series,series_id,category,unit,frequency
 2023-09-01,625,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
 2023-12-01,630,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
 2024-03-01,630,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
-2024-06-01,648.5,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
+2024-06-01,647.5,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
 2024-09-01,645,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
 2024-12-01,650,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
 2025-03-01,655,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
 2025-06-01,670,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
-2025-09-01,679,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
-2025-12-01,710,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
-2026-03-01,714.5,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
-2026-06-01,710,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
+2025-09-01,680,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
+2025-12-01,715,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
+2026-03-01,715,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
+2026-06-01,720,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
+2026-09-01,680,Median Price Attached Dwellings ;  Rest of NSW ;,A83728578L,House Prices,$'000,Quarter
 2003-09-01,136,Median Price Attached Dwellings ;  Rest of NT ;,A83728602A,House Prices,$'000,Quarter
 2003-12-01,129,Median Price Attached Dwellings ;  Rest of NT ;,A83728602A,House Prices,$'000,Quarter
 2004-03-01,150,Median Price Attached Dwellings ;  Rest of NT ;,A83728602A,House Prices,$'000,Quarter
@@ -1533,10 +1551,11 @@ date,value,series,series_id,category,unit,frequency
 2024-12-01,261.5,Median Price Attached Dwellings ;  Rest of NT ;,A83728602A,House Prices,$'000,Quarter
 2025-03-01,263,Median Price Attached Dwellings ;  Rest of NT ;,A83728602A,House Prices,$'000,Quarter
 2025-06-01,297.5,Median Price Attached Dwellings ;  Rest of NT ;,A83728602A,House Prices,$'000,Quarter
-2025-09-01,310,Median Price Attached Dwellings ;  Rest of NT ;,A83728602A,House Prices,$'000,Quarter
-2025-12-01,315,Median Price Attached Dwellings ;  Rest of NT ;,A83728602A,House Prices,$'000,Quarter
+2025-09-01,311,Median Price Attached Dwellings ;  Rest of NT ;,A83728602A,House Prices,$'000,Quarter
+2025-12-01,295,Median Price Attached Dwellings ;  Rest of NT ;,A83728602A,House Prices,$'000,Quarter
 2026-03-01,330,Median Price Attached Dwellings ;  Rest of NT ;,A83728602A,House Prices,$'000,Quarter
-2026-06-01,340,Median Price Attached Dwellings ;  Rest of NT ;,A83728602A,House Prices,$'000,Quarter
+2026-06-01,349,Median Price Attached Dwellings ;  Rest of NT ;,A83728602A,House Prices,$'000,Quarter
+2026-09-01,331.5,Median Price Attached Dwellings ;  Rest of NT ;,A83728602A,House Prices,$'000,Quarter
 2003-09-01,230,Median Price Attached Dwellings ;  Rest of Qld. ;,A83728586L,House Prices,$'000,Quarter
 2003-12-01,240,Median Price Attached Dwellings ;  Rest of Qld. ;,A83728586L,House Prices,$'000,Quarter
 2004-03-01,257,Median Price Attached Dwellings ;  Rest of Qld. ;,A83728586L,House Prices,$'000,Quarter
@@ -1625,10 +1644,11 @@ date,value,series,series_id,category,unit,frequency
 2024-12-01,670,Median Price Attached Dwellings ;  Rest of Qld. ;,A83728586L,House Prices,$'000,Quarter
 2025-03-01,700,Median Price Attached Dwellings ;  Rest of Qld. ;,A83728586L,House Prices,$'000,Quarter
 2025-06-01,720,Median Price Attached Dwellings ;  Rest of Qld. ;,A83728586L,House Prices,$'000,Quarter
-2025-09-01,742.5,Median Price Attached Dwellings ;  Rest of Qld. ;,A83728586L,House Prices,$'000,Quarter
-2025-12-01,790,Median Price Attached Dwellings ;  Rest of Qld. ;,A83728586L,House Prices,$'000,Quarter
+2025-09-01,742.3,Median Price Attached Dwellings ;  Rest of Qld. ;,A83728586L,House Prices,$'000,Quarter
+2025-12-01,794.4,Median Price Attached Dwellings ;  Rest of Qld. ;,A83728586L,House Prices,$'000,Quarter
 2026-03-01,830,Median Price Attached Dwellings ;  Rest of Qld. ;,A83728586L,House Prices,$'000,Quarter
-2026-06-01,805,Median Price Attached Dwellings ;  Rest of Qld. ;,A83728586L,House Prices,$'000,Quarter
+2026-06-01,811.5,Median Price Attached Dwellings ;  Rest of Qld. ;,A83728586L,House Prices,$'000,Quarter
+2026-09-01,775,Median Price Attached Dwellings ;  Rest of Qld. ;,A83728586L,House Prices,$'000,Quarter
 2003-09-01,82,Median Price Attached Dwellings ;  Rest of SA ;,A83728590C,House Prices,$'000,Quarter
 2003-12-01,85,Median Price Attached Dwellings ;  Rest of SA ;,A83728590C,House Prices,$'000,Quarter
 2004-03-01,82.9,Median Price Attached Dwellings ;  Rest of SA ;,A83728590C,House Prices,$'000,Quarter
@@ -1718,9 +1738,10 @@ date,value,series,series_id,category,unit,frequency
 2025-03-01,297,Median Price Attached Dwellings ;  Rest of SA ;,A83728590C,House Prices,$'000,Quarter
 2025-06-01,313.3,Median Price Attached Dwellings ;  Rest of SA ;,A83728590C,House Prices,$'000,Quarter
 2025-09-01,365,Median Price Attached Dwellings ;  Rest of SA ;,A83728590C,House Prices,$'000,Quarter
-2025-12-01,404.5,Median Price Attached Dwellings ;  Rest of SA ;,A83728590C,House Prices,$'000,Quarter
+2025-12-01,404,Median Price Attached Dwellings ;  Rest of SA ;,A83728590C,House Prices,$'000,Quarter
 2026-03-01,350,Median Price Attached Dwellings ;  Rest of SA ;,A83728590C,House Prices,$'000,Quarter
-2026-06-01,378.8,Median Price Attached Dwellings ;  Rest of SA ;,A83728590C,House Prices,$'000,Quarter
+2026-06-01,387.5,Median Price Attached Dwellings ;  Rest of SA ;,A83728590C,House Prices,$'000,Quarter
+2026-09-01,427,Median Price Attached Dwellings ;  Rest of SA ;,A83728590C,House Prices,$'000,Quarter
 2003-09-01,130,Median Price Attached Dwellings ;  Rest of Tas. ;,A83728598W,House Prices,$'000,Quarter
 2003-12-01,120,Median Price Attached Dwellings ;  Rest of Tas. ;,A83728598W,House Prices,$'000,Quarter
 2004-03-01,145,Median Price Attached Dwellings ;  Rest of Tas. ;,A83728598W,House Prices,$'000,Quarter
@@ -1809,10 +1830,11 @@ date,value,series,series_id,category,unit,frequency
 2024-12-01,465,Median Price Attached Dwellings ;  Rest of Tas. ;,A83728598W,House Prices,$'000,Quarter
 2025-03-01,440,Median Price Attached Dwellings ;  Rest of Tas. ;,A83728598W,House Prices,$'000,Quarter
 2025-06-01,450,Median Price Attached Dwellings ;  Rest of Tas. ;,A83728598W,House Prices,$'000,Quarter
-2025-09-01,457,Median Price Attached Dwellings ;  Rest of Tas. ;,A83728598W,House Prices,$'000,Quarter
-2025-12-01,498.8,Median Price Attached Dwellings ;  Rest of Tas. ;,A83728598W,House Prices,$'000,Quarter
-2026-03-01,500,Median Price Attached Dwellings ;  Rest of Tas. ;,A83728598W,House Prices,$'000,Quarter
-2026-06-01,500,Median Price Attached Dwellings ;  Rest of Tas. ;,A83728598W,House Prices,$'000,Quarter
+2025-09-01,450.5,Median Price Attached Dwellings ;  Rest of Tas. ;,A83728598W,House Prices,$'000,Quarter
+2025-12-01,495,Median Price Attached Dwellings ;  Rest of Tas. ;,A83728598W,House Prices,$'000,Quarter
+2026-03-01,499.5,Median Price Attached Dwellings ;  Rest of Tas. ;,A83728598W,House Prices,$'000,Quarter
+2026-06-01,510,Median Price Attached Dwellings ;  Rest of Tas. ;,A83728598W,House Prices,$'000,Quarter
+2026-09-01,525,Median Price Attached Dwellings ;  Rest of Tas. ;,A83728598W,House Prices,$'000,Quarter
 2003-09-01,160,Median Price Attached Dwellings ;  Rest of Vic. ;,A83728582C,House Prices,$'000,Quarter
 2003-12-01,170,Median Price Attached Dwellings ;  Rest of Vic. ;,A83728582C,House Prices,$'000,Quarter
 2004-03-01,173,Median Price Attached Dwellings ;  Rest of Vic. ;,A83728582C,House Prices,$'000,Quarter
@@ -1901,10 +1923,11 @@ date,value,series,series_id,category,unit,frequency
 2024-12-01,419.5,Median Price Attached Dwellings ;  Rest of Vic. ;,A83728582C,House Prices,$'000,Quarter
 2025-03-01,430,Median Price Attached Dwellings ;  Rest of Vic. ;,A83728582C,House Prices,$'000,Quarter
 2025-06-01,436,Median Price Attached Dwellings ;  Rest of Vic. ;,A83728582C,House Prices,$'000,Quarter
-2025-09-01,440,Median Price Attached Dwellings ;  Rest of Vic. ;,A83728582C,House Prices,$'000,Quarter
+2025-09-01,440.6,Median Price Attached Dwellings ;  Rest of Vic. ;,A83728582C,House Prices,$'000,Quarter
 2025-12-01,465,Median Price Attached Dwellings ;  Rest of Vic. ;,A83728582C,House Prices,$'000,Quarter
 2026-03-01,480,Median Price Attached Dwellings ;  Rest of Vic. ;,A83728582C,House Prices,$'000,Quarter
-2026-06-01,467.8,Median Price Attached Dwellings ;  Rest of Vic. ;,A83728582C,House Prices,$'000,Quarter
+2026-06-01,470,Median Price Attached Dwellings ;  Rest of Vic. ;,A83728582C,House Prices,$'000,Quarter
+2026-09-01,480,Median Price Attached Dwellings ;  Rest of Vic. ;,A83728582C,House Prices,$'000,Quarter
 2003-09-01,135.5,Median Price Attached Dwellings ;  Rest of WA ;,A83728594L,House Prices,$'000,Quarter
 2003-12-01,138,Median Price Attached Dwellings ;  Rest of WA ;,A83728594L,House Prices,$'000,Quarter
 2004-03-01,139,Median Price Attached Dwellings ;  Rest of WA ;,A83728594L,House Prices,$'000,Quarter
@@ -1994,9 +2017,10 @@ date,value,series,series_id,category,unit,frequency
 2025-03-01,420,Median Price Attached Dwellings ;  Rest of WA ;,A83728594L,House Prices,$'000,Quarter
 2025-06-01,410,Median Price Attached Dwellings ;  Rest of WA ;,A83728594L,House Prices,$'000,Quarter
 2025-09-01,435,Median Price Attached Dwellings ;  Rest of WA ;,A83728594L,House Prices,$'000,Quarter
-2025-12-01,450,Median Price Attached Dwellings ;  Rest of WA ;,A83728594L,House Prices,$'000,Quarter
-2026-03-01,500,Median Price Attached Dwellings ;  Rest of WA ;,A83728594L,House Prices,$'000,Quarter
-2026-06-01,520,Median Price Attached Dwellings ;  Rest of WA ;,A83728594L,House Prices,$'000,Quarter
+2025-12-01,447.5,Median Price Attached Dwellings ;  Rest of WA ;,A83728594L,House Prices,$'000,Quarter
+2026-03-01,502.5,Median Price Attached Dwellings ;  Rest of WA ;,A83728594L,House Prices,$'000,Quarter
+2026-06-01,522,Median Price Attached Dwellings ;  Rest of WA ;,A83728594L,House Prices,$'000,Quarter
+2026-09-01,516,Median Price Attached Dwellings ;  Rest of WA ;,A83728594L,House Prices,$'000,Quarter
 2003-09-01,371,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
 2003-12-01,387,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
 2004-03-01,380,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
@@ -2080,15 +2104,16 @@ date,value,series,series_id,category,unit,frequency
 2023-09-01,795,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
 2023-12-01,800,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
 2024-03-01,790,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
-2024-06-01,805,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
-2024-09-01,815,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
-2024-12-01,820,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
+2024-06-01,808.8,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
+2024-09-01,818,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
+2024-12-01,825,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
 2025-03-01,820,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
-2025-06-01,830,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
+2025-06-01,835,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
 2025-09-01,845,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
-2025-12-01,864.9,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
-2026-03-01,855.5,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
-2026-06-01,840,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
+2025-12-01,865,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
+2026-03-01,860,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
+2026-06-01,850,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
+2026-09-01,825,Median Price Attached Dwellings ;  Sydney ;,A83728546V,House Prices,$'000,Quarter
 2002-03-01,166,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
 2002-06-01,175,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
 2002-09-01,181,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
@@ -2179,14 +2204,15 @@ date,value,series,series_id,category,unit,frequency
 2023-12-01,750,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
 2024-03-01,765,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
 2024-06-01,785,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
-2024-09-01,817.5,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
+2024-09-01,817,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
 2024-12-01,850,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
-2025-03-01,852,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
+2025-03-01,851.8,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
 2025-06-01,861,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
-2025-09-01,899,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
-2025-12-01,955.2,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
+2025-09-01,895,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
+2025-12-01,950.3,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
 2026-03-01,985,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
-2026-06-01,975,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
+2026-06-01,979.7,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
+2026-09-01,930,Median Price Established Houses ;  Adelaide ;,A83728557A,House Prices,$'000,Quarter
 2002-03-01,185,Median Price Established Houses ;  Brisbane ;,A83728553T,House Prices,$'000,Quarter
 2002-06-01,182.6,Median Price Established Houses ;  Brisbane ;,A83728553T,House Prices,$'000,Quarter
 2002-09-01,198,Median Price Established Houses ;  Brisbane ;,A83728553T,House Prices,$'000,Quarter
@@ -2279,12 +2305,13 @@ date,value,series,series_id,category,unit,frequency
 2024-06-01,890,Median Price Established Houses ;  Brisbane ;,A83728553T,House Prices,$'000,Quarter
 2024-09-01,890,Median Price Established Houses ;  Brisbane ;,A83728553T,House Prices,$'000,Quarter
 2024-12-01,935,Median Price Established Houses ;  Brisbane ;,A83728553T,House Prices,$'000,Quarter
-2025-03-01,947.7,Median Price Established Houses ;  Brisbane ;,A83728553T,House Prices,$'000,Quarter
-2025-06-01,972,Median Price Established Houses ;  Brisbane ;,A83728553T,House Prices,$'000,Quarter
-2025-09-01,1025,Median Price Established Houses ;  Brisbane ;,A83728553T,House Prices,$'000,Quarter
-2025-12-01,1102.3,Median Price Established Houses ;  Brisbane ;,A83728553T,House Prices,$'000,Quarter
+2025-03-01,948.3,Median Price Established Houses ;  Brisbane ;,A83728553T,House Prices,$'000,Quarter
+2025-06-01,971,Median Price Established Houses ;  Brisbane ;,A83728553T,House Prices,$'000,Quarter
+2025-09-01,1024,Median Price Established Houses ;  Brisbane ;,A83728553T,House Prices,$'000,Quarter
+2025-12-01,1102,Median Price Established Houses ;  Brisbane ;,A83728553T,House Prices,$'000,Quarter
 2026-03-01,1160,Median Price Established Houses ;  Brisbane ;,A83728553T,House Prices,$'000,Quarter
-2026-06-01,1155,Median Price Established Houses ;  Brisbane ;,A83728553T,House Prices,$'000,Quarter
+2026-06-01,1165,Median Price Established Houses ;  Brisbane ;,A83728553T,House Prices,$'000,Quarter
+2026-09-01,1075,Median Price Established Houses ;  Brisbane ;,A83728553T,House Prices,$'000,Quarter
 2002-03-01,245,Median Price Established Houses ;  Canberra ;,A83728573A,House Prices,$'000,Quarter
 2002-06-01,258,Median Price Established Houses ;  Canberra ;,A83728573A,House Prices,$'000,Quarter
 2002-09-01,275,Median Price Established Houses ;  Canberra ;,A83728573A,House Prices,$'000,Quarter
@@ -2379,10 +2406,11 @@ date,value,series,series_id,category,unit,frequency
 2024-12-01,1000,Median Price Established Houses ;  Canberra ;,A83728573A,House Prices,$'000,Quarter
 2025-03-01,975,Median Price Established Houses ;  Canberra ;,A83728573A,House Prices,$'000,Quarter
 2025-06-01,1000,Median Price Established Houses ;  Canberra ;,A83728573A,House Prices,$'000,Quarter
-2025-09-01,1030,Median Price Established Houses ;  Canberra ;,A83728573A,House Prices,$'000,Quarter
-2025-12-01,1070,Median Price Established Houses ;  Canberra ;,A83728573A,House Prices,$'000,Quarter
+2025-09-01,1025.5,Median Price Established Houses ;  Canberra ;,A83728573A,House Prices,$'000,Quarter
+2025-12-01,1080,Median Price Established Houses ;  Canberra ;,A83728573A,House Prices,$'000,Quarter
 2026-03-01,1080,Median Price Established Houses ;  Canberra ;,A83728573A,House Prices,$'000,Quarter
-2026-06-01,1030,Median Price Established Houses ;  Canberra ;,A83728573A,House Prices,$'000,Quarter
+2026-06-01,1035,Median Price Established Houses ;  Canberra ;,A83728573A,House Prices,$'000,Quarter
+2026-09-01,990,Median Price Established Houses ;  Canberra ;,A83728573A,House Prices,$'000,Quarter
 2002-03-01,190,Median Price Established Houses ;  Darwin ;,A83728569K,House Prices,$'000,Quarter
 2002-06-01,188.3,Median Price Established Houses ;  Darwin ;,A83728569K,House Prices,$'000,Quarter
 2002-09-01,190,Median Price Established Houses ;  Darwin ;,A83728569K,House Prices,$'000,Quarter
@@ -2478,9 +2506,10 @@ date,value,series,series_id,category,unit,frequency
 2025-03-01,599.8,Median Price Established Houses ;  Darwin ;,A83728569K,House Prices,$'000,Quarter
 2025-06-01,620,Median Price Established Houses ;  Darwin ;,A83728569K,House Prices,$'000,Quarter
 2025-09-01,670,Median Price Established Houses ;  Darwin ;,A83728569K,House Prices,$'000,Quarter
-2025-12-01,710,Median Price Established Houses ;  Darwin ;,A83728569K,House Prices,$'000,Quarter
+2025-12-01,700,Median Price Established Houses ;  Darwin ;,A83728569K,House Prices,$'000,Quarter
 2026-03-01,750,Median Price Established Houses ;  Darwin ;,A83728569K,House Prices,$'000,Quarter
-2026-06-01,752.5,Median Price Established Houses ;  Darwin ;,A83728569K,House Prices,$'000,Quarter
+2026-06-01,750,Median Price Established Houses ;  Darwin ;,A83728569K,House Prices,$'000,Quarter
+2026-09-01,760,Median Price Established Houses ;  Darwin ;,A83728569K,House Prices,$'000,Quarter
 2002-03-01,123.3,Median Price Established Houses ;  Hobart ;,A83728565A,House Prices,$'000,Quarter
 2002-06-01,117,Median Price Established Houses ;  Hobart ;,A83728565A,House Prices,$'000,Quarter
 2002-09-01,124,Median Price Established Houses ;  Hobart ;,A83728565A,House Prices,$'000,Quarter
@@ -2575,10 +2604,11 @@ date,value,series,series_id,category,unit,frequency
 2024-12-01,715,Median Price Established Houses ;  Hobart ;,A83728565A,House Prices,$'000,Quarter
 2025-03-01,717,Median Price Established Houses ;  Hobart ;,A83728565A,House Prices,$'000,Quarter
 2025-06-01,715,Median Price Established Houses ;  Hobart ;,A83728565A,House Prices,$'000,Quarter
-2025-09-01,722.5,Median Price Established Houses ;  Hobart ;,A83728565A,House Prices,$'000,Quarter
+2025-09-01,721.5,Median Price Established Houses ;  Hobart ;,A83728565A,House Prices,$'000,Quarter
 2025-12-01,750,Median Price Established Houses ;  Hobart ;,A83728565A,House Prices,$'000,Quarter
 2026-03-01,750,Median Price Established Houses ;  Hobart ;,A83728565A,House Prices,$'000,Quarter
-2026-06-01,750,Median Price Established Houses ;  Hobart ;,A83728565A,House Prices,$'000,Quarter
+2026-06-01,760,Median Price Established Houses ;  Hobart ;,A83728565A,House Prices,$'000,Quarter
+2026-09-01,740,Median Price Established Houses ;  Hobart ;,A83728565A,House Prices,$'000,Quarter
 2002-03-01,241,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
 2002-06-01,260,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
 2002-09-01,265,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
@@ -2668,15 +2698,16 @@ date,value,series,series_id,category,unit,frequency
 2023-09-01,832,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
 2023-12-01,865,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
 2024-03-01,845,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
-2024-06-01,842,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
-2024-09-01,822.3,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
+2024-06-01,843,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
+2024-09-01,822,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
 2024-12-01,850,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
 2025-03-01,835,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
 2025-06-01,840,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
 2025-09-01,845,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
-2025-12-01,895,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
-2026-03-01,875,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
-2026-06-01,850,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
+2025-12-01,894.1,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
+2026-03-01,880,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
+2026-06-01,870,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
+2026-09-01,807.5,Median Price Established Houses ;  Melbourne ;,A83728549A,House Prices,$'000,Quarter
 2002-03-01,190,Median Price Established Houses ;  Perth ;,A83728561T,House Prices,$'000,Quarter
 2002-06-01,190,Median Price Established Houses ;  Perth ;,A83728561T,House Prices,$'000,Quarter
 2002-09-01,195,Median Price Established Houses ;  Perth ;,A83728561T,House Prices,$'000,Quarter
@@ -2771,10 +2802,11 @@ date,value,series,series_id,category,unit,frequency
 2024-12-01,820,Median Price Established Houses ;  Perth ;,A83728561T,House Prices,$'000,Quarter
 2025-03-01,820,Median Price Established Houses ;  Perth ;,A83728561T,House Prices,$'000,Quarter
 2025-06-01,850,Median Price Established Houses ;  Perth ;,A83728561T,House Prices,$'000,Quarter
-2025-09-01,874,Median Price Established Houses ;  Perth ;,A83728561T,House Prices,$'000,Quarter
+2025-09-01,875,Median Price Established Houses ;  Perth ;,A83728561T,House Prices,$'000,Quarter
 2025-12-01,960,Median Price Established Houses ;  Perth ;,A83728561T,House Prices,$'000,Quarter
-2026-03-01,1005,Median Price Established Houses ;  Perth ;,A83728561T,House Prices,$'000,Quarter
-2026-06-01,1010,Median Price Established Houses ;  Perth ;,A83728561T,House Prices,$'000,Quarter
+2026-03-01,1010,Median Price Established Houses ;  Perth ;,A83728561T,House Prices,$'000,Quarter
+2026-06-01,1020,Median Price Established Houses ;  Perth ;,A83728561T,House Prices,$'000,Quarter
+2026-09-01,938,Median Price Established Houses ;  Perth ;,A83728561T,House Prices,$'000,Quarter
 2003-09-01,247.3,Median Price Established Houses ;  Rest of NSW ;,A83728577K,House Prices,$'000,Quarter
 2003-12-01,255,Median Price Established Houses ;  Rest of NSW ;,A83728577K,House Prices,$'000,Quarter
 2004-03-01,265,Median Price Established Houses ;  Rest of NSW ;,A83728577K,House Prices,$'000,Quarter
@@ -2862,11 +2894,12 @@ date,value,series,series_id,category,unit,frequency
 2024-09-01,745,Median Price Established Houses ;  Rest of NSW ;,A83728577K,House Prices,$'000,Quarter
 2024-12-01,760,Median Price Established Houses ;  Rest of NSW ;,A83728577K,House Prices,$'000,Quarter
 2025-03-01,764.5,Median Price Established Houses ;  Rest of NSW ;,A83728577K,House Prices,$'000,Quarter
-2025-06-01,771,Median Price Established Houses ;  Rest of NSW ;,A83728577K,House Prices,$'000,Quarter
-2025-09-01,782.5,Median Price Established Houses ;  Rest of NSW ;,A83728577K,House Prices,$'000,Quarter
+2025-06-01,770,Median Price Established Houses ;  Rest of NSW ;,A83728577K,House Prices,$'000,Quarter
+2025-09-01,785,Median Price Established Houses ;  Rest of NSW ;,A83728577K,House Prices,$'000,Quarter
 2025-12-01,810,Median Price Established Houses ;  Rest of NSW ;,A83728577K,House Prices,$'000,Quarter
 2026-03-01,830,Median Price Established Houses ;  Rest of NSW ;,A83728577K,House Prices,$'000,Quarter
-2026-06-01,810,Median Price Established Houses ;  Rest of NSW ;,A83728577K,House Prices,$'000,Quarter
+2026-06-01,812.8,Median Price Established Houses ;  Rest of NSW ;,A83728577K,House Prices,$'000,Quarter
+2026-09-01,805,Median Price Established Houses ;  Rest of NSW ;,A83728577K,House Prices,$'000,Quarter
 2003-09-01,195,Median Price Established Houses ;  Rest of NT ;,A83728601X,House Prices,$'000,Quarter
 2003-12-01,204.5,Median Price Established Houses ;  Rest of NT ;,A83728601X,House Prices,$'000,Quarter
 2004-03-01,217.8,Median Price Established Houses ;  Rest of NT ;,A83728601X,House Prices,$'000,Quarter
@@ -2955,10 +2988,11 @@ date,value,series,series_id,category,unit,frequency
 2024-12-01,462.5,Median Price Established Houses ;  Rest of NT ;,A83728601X,House Prices,$'000,Quarter
 2025-03-01,435,Median Price Established Houses ;  Rest of NT ;,A83728601X,House Prices,$'000,Quarter
 2025-06-01,444.3,Median Price Established Houses ;  Rest of NT ;,A83728601X,House Prices,$'000,Quarter
-2025-09-01,433,Median Price Established Houses ;  Rest of NT ;,A83728601X,House Prices,$'000,Quarter
-2025-12-01,465,Median Price Established Houses ;  Rest of NT ;,A83728601X,House Prices,$'000,Quarter
+2025-09-01,430,Median Price Established Houses ;  Rest of NT ;,A83728601X,House Prices,$'000,Quarter
+2025-12-01,466.3,Median Price Established Houses ;  Rest of NT ;,A83728601X,House Prices,$'000,Quarter
 2026-03-01,450,Median Price Established Houses ;  Rest of NT ;,A83728601X,House Prices,$'000,Quarter
 2026-06-01,450,Median Price Established Houses ;  Rest of NT ;,A83728601X,House Prices,$'000,Quarter
+2026-09-01,450,Median Price Established Houses ;  Rest of NT ;,A83728601X,House Prices,$'000,Quarter
 2003-09-01,197,Median Price Established Houses ;  Rest of Qld. ;,A83728585K,House Prices,$'000,Quarter
 2003-12-01,205,Median Price Established Houses ;  Rest of Qld. ;,A83728585K,House Prices,$'000,Quarter
 2004-03-01,224,Median Price Established Houses ;  Rest of Qld. ;,A83728585K,House Prices,$'000,Quarter
@@ -3046,11 +3080,12 @@ date,value,series,series_id,category,unit,frequency
 2024-09-01,649,Median Price Established Houses ;  Rest of Qld. ;,A83728585K,House Prices,$'000,Quarter
 2024-12-01,675,Median Price Established Houses ;  Rest of Qld. ;,A83728585K,House Prices,$'000,Quarter
 2025-03-01,710,Median Price Established Houses ;  Rest of Qld. ;,A83728585K,House Prices,$'000,Quarter
-2025-06-01,726.6,Median Price Established Houses ;  Rest of Qld. ;,A83728585K,House Prices,$'000,Quarter
+2025-06-01,726.3,Median Price Established Houses ;  Rest of Qld. ;,A83728585K,House Prices,$'000,Quarter
 2025-09-01,770,Median Price Established Houses ;  Rest of Qld. ;,A83728585K,House Prices,$'000,Quarter
 2025-12-01,795,Median Price Established Houses ;  Rest of Qld. ;,A83728585K,House Prices,$'000,Quarter
-2026-03-01,825,Median Price Established Houses ;  Rest of Qld. ;,A83728585K,House Prices,$'000,Quarter
-2026-06-01,800,Median Price Established Houses ;  Rest of Qld. ;,A83728585K,House Prices,$'000,Quarter
+2026-03-01,825.7,Median Price Established Houses ;  Rest of Qld. ;,A83728585K,House Prices,$'000,Quarter
+2026-06-01,816.5,Median Price Established Houses ;  Rest of Qld. ;,A83728585K,House Prices,$'000,Quarter
+2026-09-01,778,Median Price Established Houses ;  Rest of Qld. ;,A83728585K,House Prices,$'000,Quarter
 2003-09-01,150,Median Price Established Houses ;  Rest of SA ;,A83728589V,House Prices,$'000,Quarter
 2003-12-01,162,Median Price Established Houses ;  Rest of SA ;,A83728589V,House Prices,$'000,Quarter
 2004-03-01,166.6,Median Price Established Houses ;  Rest of SA ;,A83728589V,House Prices,$'000,Quarter
@@ -3137,12 +3172,13 @@ date,value,series,series_id,category,unit,frequency
 2024-06-01,450,Median Price Established Houses ;  Rest of SA ;,A83728589V,House Prices,$'000,Quarter
 2024-09-01,465,Median Price Established Houses ;  Rest of SA ;,A83728589V,House Prices,$'000,Quarter
 2024-12-01,500,Median Price Established Houses ;  Rest of SA ;,A83728589V,House Prices,$'000,Quarter
-2025-03-01,485,Median Price Established Houses ;  Rest of SA ;,A83728589V,House Prices,$'000,Quarter
+2025-03-01,487.5,Median Price Established Houses ;  Rest of SA ;,A83728589V,House Prices,$'000,Quarter
 2025-06-01,505,Median Price Established Houses ;  Rest of SA ;,A83728589V,House Prices,$'000,Quarter
 2025-09-01,540,Median Price Established Houses ;  Rest of SA ;,A83728589V,House Prices,$'000,Quarter
-2025-12-01,579.5,Median Price Established Houses ;  Rest of SA ;,A83728589V,House Prices,$'000,Quarter
+2025-12-01,580,Median Price Established Houses ;  Rest of SA ;,A83728589V,House Prices,$'000,Quarter
 2026-03-01,600,Median Price Established Houses ;  Rest of SA ;,A83728589V,House Prices,$'000,Quarter
-2026-06-01,584.5,Median Price Established Houses ;  Rest of SA ;,A83728589V,House Prices,$'000,Quarter
+2026-06-01,590,Median Price Established Houses ;  Rest of SA ;,A83728589V,House Prices,$'000,Quarter
+2026-09-01,600,Median Price Established Houses ;  Rest of SA ;,A83728589V,House Prices,$'000,Quarter
 2003-09-01,125,Median Price Established Houses ;  Rest of Tas. ;,A83728597V,House Prices,$'000,Quarter
 2003-12-01,139.3,Median Price Established Houses ;  Rest of Tas. ;,A83728597V,House Prices,$'000,Quarter
 2004-03-01,156,Median Price Established Houses ;  Rest of Tas. ;,A83728597V,House Prices,$'000,Quarter
@@ -3232,9 +3268,10 @@ date,value,series,series_id,category,unit,frequency
 2025-03-01,550,Median Price Established Houses ;  Rest of Tas. ;,A83728597V,House Prices,$'000,Quarter
 2025-06-01,550,Median Price Established Houses ;  Rest of Tas. ;,A83728597V,House Prices,$'000,Quarter
 2025-09-01,580,Median Price Established Houses ;  Rest of Tas. ;,A83728597V,House Prices,$'000,Quarter
-2025-12-01,605,Median Price Established Houses ;  Rest of Tas. ;,A83728597V,House Prices,$'000,Quarter
+2025-12-01,608,Median Price Established Houses ;  Rest of Tas. ;,A83728597V,House Prices,$'000,Quarter
 2026-03-01,620,Median Price Established Houses ;  Rest of Tas. ;,A83728597V,House Prices,$'000,Quarter
-2026-06-01,625,Median Price Established Houses ;  Rest of Tas. ;,A83728597V,House Prices,$'000,Quarter
+2026-06-01,623,Median Price Established Houses ;  Rest of Tas. ;,A83728597V,House Prices,$'000,Quarter
+2026-09-01,626,Median Price Established Houses ;  Rest of Tas. ;,A83728597V,House Prices,$'000,Quarter
 2003-09-01,176,Median Price Established Houses ;  Rest of Vic. ;,A83728581A,House Prices,$'000,Quarter
 2003-12-01,185,Median Price Established Houses ;  Rest of Vic. ;,A83728581A,House Prices,$'000,Quarter
 2004-03-01,190,Median Price Established Houses ;  Rest of Vic. ;,A83728581A,House Prices,$'000,Quarter
@@ -3326,7 +3363,8 @@ date,value,series,series_id,category,unit,frequency
 2025-09-01,590,Median Price Established Houses ;  Rest of Vic. ;,A83728581A,House Prices,$'000,Quarter
 2025-12-01,615,Median Price Established Houses ;  Rest of Vic. ;,A83728581A,House Prices,$'000,Quarter
 2026-03-01,630,Median Price Established Houses ;  Rest of Vic. ;,A83728581A,House Prices,$'000,Quarter
-2026-06-01,625,Median Price Established Houses ;  Rest of Vic. ;,A83728581A,House Prices,$'000,Quarter
+2026-06-01,630,Median Price Established Houses ;  Rest of Vic. ;,A83728581A,House Prices,$'000,Quarter
+2026-09-01,630,Median Price Established Houses ;  Rest of Vic. ;,A83728581A,House Prices,$'000,Quarter
 2003-09-01,160,Median Price Established Houses ;  Rest of WA ;,A83728593K,House Prices,$'000,Quarter
 2003-12-01,164,Median Price Established Houses ;  Rest of WA ;,A83728593K,House Prices,$'000,Quarter
 2004-03-01,178,Median Price Established Houses ;  Rest of WA ;,A83728593K,House Prices,$'000,Quarter
@@ -3415,10 +3453,11 @@ date,value,series,series_id,category,unit,frequency
 2024-12-01,520,Median Price Established Houses ;  Rest of WA ;,A83728593K,House Prices,$'000,Quarter
 2025-03-01,540,Median Price Established Houses ;  Rest of WA ;,A83728593K,House Prices,$'000,Quarter
 2025-06-01,550,Median Price Established Houses ;  Rest of WA ;,A83728593K,House Prices,$'000,Quarter
-2025-09-01,577.5,Median Price Established Houses ;  Rest of WA ;,A83728593K,House Prices,$'000,Quarter
-2025-12-01,625,Median Price Established Houses ;  Rest of WA ;,A83728593K,House Prices,$'000,Quarter
+2025-09-01,575,Median Price Established Houses ;  Rest of WA ;,A83728593K,House Prices,$'000,Quarter
+2025-12-01,628,Median Price Established Houses ;  Rest of WA ;,A83728593K,House Prices,$'000,Quarter
 2026-03-01,665,Median Price Established Houses ;  Rest of WA ;,A83728593K,House Prices,$'000,Quarter
 2026-06-01,665,Median Price Established Houses ;  Rest of WA ;,A83728593K,House Prices,$'000,Quarter
+2026-09-01,655,Median Price Established Houses ;  Rest of WA ;,A83728593K,House Prices,$'000,Quarter
 2002-03-01,365,Median Price Established Houses ;  Sydney ;,A83728545T,House Prices,$'000,Quarter
 2002-06-01,393.5,Median Price Established Houses ;  Sydney ;,A83728545T,House Prices,$'000,Quarter
 2002-09-01,413,Median Price Established Houses ;  Sydney ;,A83728545T,House Prices,$'000,Quarter
@@ -3513,10 +3552,11 @@ date,value,series,series_id,category,unit,frequency
 2024-12-01,1450,Median Price Established Houses ;  Sydney ;,A83728545T,House Prices,$'000,Quarter
 2025-03-01,1450,Median Price Established Houses ;  Sydney ;,A83728545T,House Prices,$'000,Quarter
 2025-06-01,1520,Median Price Established Houses ;  Sydney ;,A83728545T,House Prices,$'000,Quarter
-2025-09-01,1521.5,Median Price Established Houses ;  Sydney ;,A83728545T,House Prices,$'000,Quarter
+2025-09-01,1520,Median Price Established Houses ;  Sydney ;,A83728545T,House Prices,$'000,Quarter
 2025-12-01,1570,Median Price Established Houses ;  Sydney ;,A83728545T,House Prices,$'000,Quarter
-2026-03-01,1550,Median Price Established Houses ;  Sydney ;,A83728545T,House Prices,$'000,Quarter
-2026-06-01,1487.6,Median Price Established Houses ;  Sydney ;,A83728545T,House Prices,$'000,Quarter
+2026-03-01,1556,Median Price Established Houses ;  Sydney ;,A83728545T,House Prices,$'000,Quarter
+2026-06-01,1520,Median Price Established Houses ;  Sydney ;,A83728545T,House Prices,$'000,Quarter
+2026-09-01,1400,Median Price Established Houses ;  Sydney ;,A83728545T,House Prices,$'000,Quarter
 2002-09-01,24529,FHB New Loan Commitments (Number),A130268484W,Housing Finance,Number,Quarter
 2002-12-01,23090,FHB New Loan Commitments (Number),A130268484W,Housing Finance,Number,Quarter
 2003-03-01,22989,FHB New Loan Commitments (Number),A130268484W,Housing Finance,Number,Quarter
