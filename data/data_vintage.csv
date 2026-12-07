@@ -1,20 +1,20 @@
 dataset,file,rows,period_min,period_max,modified_utc,refreshed_at_utc,source_group
-abs_supply_demand,data/abs_supply_demand.csv,6768,1981-06-01,2026-10-01,2026-12-04 10:29:59 UTC,2026-12-04 10:30:03 UTC,ABS live time series
-abs_timeseries,data/abs_timeseries.csv,7700,1948-07-01,2026-10-01,2026-12-04 10:29:47 UTC,2026-12-04 10:30:03 UTC,ABS live time series
-affordability_indices,data/affordability_indices.csv,1029,1988-06-30,2026-10-01,2026-12-04 10:30:02 UTC,2026-12-04 10:30:03 UTC,Derived dashboard indicators
-rba_e2_raw,data/rba_e2_raw.csv,208,,,2026-12-04 10:30:02 UTC,2026-12-04 10:30:03 UTC,RBA live tables
-rba_f1_raw,data/rba_f1_raw.csv,4039,,,2026-12-04 10:30:00 UTC,2026-12-04 10:30:03 UTC,RBA live tables
-rba_f5_raw,data/rba_f5_raw.csv,821,,,2026-12-04 10:30:01 UTC,2026-12-04 10:30:03 UTC,RBA live tables
-rba_f6_raw,data/rba_f6_raw.csv,94,,,2026-12-04 10:30:01 UTC,2026-12-04 10:30:03 UTC,RBA live tables
-rba_rates,data/rba_rates.csv,21304,1959-01-31,2026-12-03,2026-12-04 10:30:02 UTC,2026-12-04 10:30:03 UTC,RBA live tables
-sih_age_tenure_2020,data/sih_age_tenure_2020.csv,360,2019-20,2019-20,2026-12-04 10:28:22 UTC,2026-12-04 10:30:03 UTC,Static ABS SIH workbook outputs
-sih_cost_ratios_2020,data/sih_cost_ratios_2020.csv,462,2019-20,2019-20,2026-12-04 10:28:21 UTC,2026-12-04 10:30:03 UTC,Static ABS SIH workbook outputs
-sih_costs_2020,data/sih_costs_2020.csv,476,2019-20,2019-20,2026-12-04 10:28:21 UTC,2026-12-04 10:30:03 UTC,Static ABS SIH workbook outputs
-sih_estimate_quality,data/sih_estimate_quality.csv,1652,2007-08,2019-20,2026-12-04 10:28:45 UTC,2026-12-04 10:30:03 UTC,Static ABS SIH workbook outputs
-sih_geographic_2020,data/sih_geographic_2020.csv,2975,2019-20,2019-20,2026-12-04 10:28:25 UTC,2026-12-04 10:30:03 UTC,Static ABS SIH workbook outputs
-sih_lower_income_states,data/sih_lower_income_states.csv,567,2019-20,2019-20,2026-12-04 10:28:23 UTC,2026-12-04 10:30:03 UTC,Static ABS SIH workbook outputs
-sih_nhha_rental_stress,data/sih_nhha_rental_stress.csv,546,2007-08,2019-20,2026-12-04 10:28:38 UTC,2026-12-04 10:30:03 UTC,Static ABS SIH workbook outputs
-sih_recent_buyers_2020,data/sih_recent_buyers_2020.csv,513,2019-20,2019-20,2026-12-04 10:28:23 UTC,2026-12-04 10:30:03 UTC,Static ABS SIH workbook outputs
-sih_state_timeseries,data/sih_state_timeseries.csv,14974,1994-95,2019-20,2026-12-04 10:28:38 UTC,2026-12-04 10:30:03 UTC,Static ABS SIH workbook outputs
-sih_stress_bands_2020,data/sih_stress_bands_2020.csv,686,2019-20,2019-20,2026-12-04 10:28:22 UTC,2026-12-04 10:30:03 UTC,Static ABS SIH workbook outputs
-sih_timeseries_national,data/sih_timeseries_national.csv,1872,1994-95,2019-20,2026-12-04 10:28:20 UTC,2026-12-04 10:30:03 UTC,Static ABS SIH workbook outputs
+abs_supply_demand,data/abs_supply_demand.csv,6768,1981-06-01,2026-10-01,2026-12-07 02:11:23 UTC,2026-12-07 02:11:28 UTC,ABS live time series
+abs_timeseries,data/abs_timeseries.csv,7700,1948-07-01,2026-10-01,2026-12-07 02:11:11 UTC,2026-12-07 02:11:28 UTC,ABS live time series
+affordability_indices,data/affordability_indices.csv,1029,1988-06-30,2026-10-01,2026-12-07 02:11:27 UTC,2026-12-07 02:11:28 UTC,Derived dashboard indicators
+rba_e2_raw,data/rba_e2_raw.csv,208,,,2026-12-07 02:11:26 UTC,2026-12-07 02:11:28 UTC,RBA live tables
+rba_f1_raw,data/rba_f1_raw.csv,4040,,,2026-12-07 02:11:24 UTC,2026-12-07 02:11:28 UTC,RBA live tables
+rba_f5_raw,data/rba_f5_raw.csv,822,,,2026-12-07 02:11:25 UTC,2026-12-07 02:11:28 UTC,RBA live tables
+rba_f6_raw,data/rba_f6_raw.csv,95,,,2026-12-07 02:11:26 UTC,2026-12-07 02:11:28 UTC,RBA live tables
+rba_rates,data/rba_rates.csv,21358,1959-01-31,2026-12-04,2026-12-07 02:11:26 UTC,2026-12-07 02:11:28 UTC,RBA live tables
+sih_age_tenure_2020,data/sih_age_tenure_2020.csv,360,2019-20,2019-20,2026-12-07 02:09:37 UTC,2026-12-07 02:11:28 UTC,Static ABS SIH workbook outputs
+sih_cost_ratios_2020,data/sih_cost_ratios_2020.csv,462,2019-20,2019-20,2026-12-07 02:09:36 UTC,2026-12-07 02:11:28 UTC,Static ABS SIH workbook outputs
+sih_costs_2020,data/sih_costs_2020.csv,476,2019-20,2019-20,2026-12-07 02:09:36 UTC,2026-12-07 02:11:28 UTC,Static ABS SIH workbook outputs
+sih_estimate_quality,data/sih_estimate_quality.csv,1652,2007-08,2019-20,2026-12-07 02:09:56 UTC,2026-12-07 02:11:28 UTC,Static ABS SIH workbook outputs
+sih_geographic_2020,data/sih_geographic_2020.csv,2975,2019-20,2019-20,2026-12-07 02:09:39 UTC,2026-12-07 02:11:28 UTC,Static ABS SIH workbook outputs
+sih_lower_income_states,data/sih_lower_income_states.csv,567,2019-20,2019-20,2026-12-07 02:09:37 UTC,2026-12-07 02:11:28 UTC,Static ABS SIH workbook outputs
+sih_nhha_rental_stress,data/sih_nhha_rental_stress.csv,546,2007-08,2019-20,2026-12-07 02:09:51 UTC,2026-12-07 02:11:28 UTC,Static ABS SIH workbook outputs
+sih_recent_buyers_2020,data/sih_recent_buyers_2020.csv,513,2019-20,2019-20,2026-12-07 02:09:38 UTC,2026-12-07 02:11:28 UTC,Static ABS SIH workbook outputs
+sih_state_timeseries,data/sih_state_timeseries.csv,14974,1994-95,2019-20,2026-12-07 02:09:51 UTC,2026-12-07 02:11:28 UTC,Static ABS SIH workbook outputs
+sih_stress_bands_2020,data/sih_stress_bands_2020.csv,686,2019-20,2019-20,2026-12-07 02:09:37 UTC,2026-12-07 02:11:28 UTC,Static ABS SIH workbook outputs
+sih_timeseries_national,data/sih_timeseries_national.csv,1872,1994-95,2019-20,2026-12-07 02:09:35 UTC,2026-12-07 02:11:28 UTC,Static ABS SIH workbook outputs
