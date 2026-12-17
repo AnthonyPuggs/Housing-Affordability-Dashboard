@@ -6403,10 +6403,11 @@ date,value,series,series_id,category,unit,frequency
 2024-09-01,27299,Estimated Resident Population (ERP) ;  Australia ;,A2133251W,Population,000,Quarter
 2024-12-01,27391.1,Estimated Resident Population (ERP) ;  Australia ;,A2133251W,Population,000,Quarter
 2025-03-01,27528.4,Estimated Resident Population (ERP) ;  Australia ;,A2133251W,Population,000,Quarter
-2025-06-01,27601.7,Estimated Resident Population (ERP) ;  Australia ;,A2133251W,Population,000,Quarter
-2025-09-01,27712.1,Estimated Resident Population (ERP) ;  Australia ;,A2133251W,Population,000,Quarter
-2025-12-01,27790.3,Estimated Resident Population (ERP) ;  Australia ;,A2133251W,Population,000,Quarter
-2026-03-01,27921.2,Estimated Resident Population (ERP) ;  Australia ;,A2133251W,Population,000,Quarter
+2025-06-01,27601.6,Estimated Resident Population (ERP) ;  Australia ;,A2133251W,Population,000,Quarter
+2025-09-01,27710.8,Estimated Resident Population (ERP) ;  Australia ;,A2133251W,Population,000,Quarter
+2025-12-01,27788.1,Estimated Resident Population (ERP) ;  Australia ;,A2133251W,Population,000,Quarter
+2026-03-01,27918.5,Estimated Resident Population (ERP) ;  Australia ;,A2133251W,Population,000,Quarter
+2026-06-01,27990.9,Estimated Resident Population (ERP) ;  Australia ;,A2133251W,Population,000,Quarter
 1981-06-01,33.6,Natural Increase ;  Australia ;,A2133252X,Population,000,Quarter
 1981-09-01,29.6,Natural Increase ;  Australia ;,A2133252X,Population,000,Quarter
 1981-12-01,29.3,Natural Increase ;  Australia ;,A2133252X,Population,000,Quarter
@@ -6587,6 +6588,7 @@ date,value,series,series_id,category,unit,frequency
 2025-09-01,23.3,Natural Increase ;  Australia ;,A2133252X,Population,000,Quarter
 2025-12-01,22,Natural Increase ;  Australia ;,A2133252X,Population,000,Quarter
 2026-03-01,29.9,Natural Increase ;  Australia ;,A2133252X,Population,000,Quarter
+2026-06-01,27.6,Natural Increase ;  Australia ;,A2133252X,Population,000,Quarter
 1981-06-01,25.6,Net Overseas Migration ;  Australia ;,A2133254C,Population,000,Quarter
 1981-09-01,34.1,Net Overseas Migration ;  Australia ;,A2133254C,Population,000,Quarter
 1981-12-01,34.5,Net Overseas Migration ;  Australia ;,A2133254C,Population,000,Quarter
@@ -6763,7 +6765,8 @@ date,value,series,series_id,category,unit,frequency
 2024-09-01,81.6,Net Overseas Migration ;  Australia ;,A2133254C,Population,000,Quarter
 2024-12-01,64.3,Net Overseas Migration ;  Australia ;,A2133254C,Population,000,Quarter
 2025-03-01,107.7,Net Overseas Migration ;  Australia ;,A2133254C,Population,000,Quarter
-2025-06-01,47.9,Net Overseas Migration ;  Australia ;,A2133254C,Population,000,Quarter
-2025-09-01,87.1,Net Overseas Migration ;  Australia ;,A2133254C,Population,000,Quarter
-2025-12-01,56.1,Net Overseas Migration ;  Australia ;,A2133254C,Population,000,Quarter
-2026-03-01,101,Net Overseas Migration ;  Australia ;,A2133254C,Population,000,Quarter
+2025-06-01,47.8,Net Overseas Migration ;  Australia ;,A2133254C,Population,000,Quarter
+2025-09-01,85.9,Net Overseas Migration ;  Australia ;,A2133254C,Population,000,Quarter
+2025-12-01,55.2,Net Overseas Migration ;  Australia ;,A2133254C,Population,000,Quarter
+2026-03-01,100.6,Net Overseas Migration ;  Australia ;,A2133254C,Population,000,Quarter
+2026-06-01,44.7,Net Overseas Migration ;  Australia ;,A2133254C,Population,000,Quarter
